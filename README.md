@@ -16,10 +16,7 @@ Senior at Pitzer College studying Data Science & Mathematical Economics. Buildin
 
 ## Ask Me About
 
-Ask me about LLM systems, prompt engineering, multiagent architectures, 
-conversation analysis at scale, or economics. I may not know everything, but I'm always open to learn.
-
-Also happy to chat about Peruvian food and culture.
+LLM systems, multiagent architectures, conversation analysis at scale, economics, and Peruvian food and culture.
 
 ---
 
@@ -52,6 +49,9 @@ Python · SQL · R · AWS · Docker · Git · Flask · PostgreSQL · Bash
 
 ## Featured Work
 
+**[Tweet Search](https://github.com/Luis-Heredia-Vasquez/tweet-search-app)** — [Live demo](https://tweet-search-app.vercel.app/)
+Flask + PostgreSQL app for ranked full-text search over 31.5M tweets. RUM and trigram indexes, query plans tuned with EXPLAIN, Docker, GitHub Actions CI. Deployed on Vercel + Neon.
+
 **COAR.connect** — Platform for the COAR school network
 Building opportunities discovery and mentorship infrastructure for Peru's top students. Next.js, Supabase, TypeScript.
 
@@ -61,9 +61,6 @@ Analyzed large-scale WhatsApp chatbot conversations to evaluate multiagent syste
 **CMAC Entry Study** — Pitzer capstone (Fall 2026)
 Econometric analysis of municipal bank strategy, branch closures, and market dynamics in Peru. Panel data analysis, causal inference.
 
-**Flask on Docker** — Web deployment
-Containerized full-stack service with PostgreSQL, Gunicorn, Nginx. GitHub Actions CI/CD pipeline.
-
 ---
 
 ## Education
@@ -71,7 +68,7 @@ Containerized full-stack service with PostgreSQL, Gunicorn, Nginx. GitHub Action
 **Pitzer College** — Senior, Double Major
 - Data Science & Mathematical Economics
 - GPA 3.85
-- Coursework: Statistical Inference, Advanced Projects for Data Science Projects, Big Data, Machine Learning, Data Structures & Algorithms, Probability, Financial Markets, Corporate Finance, Econometrics
+- Coursework: Statistical Inference, Advanced Projects in Data Science, Big Data, Machine Learning, Data Structures & Algorithms, Probability, Financial Markets, Corporate Finance, Econometrics
 
 **University of Technology Sydney** — Study Abroad
 - Spring 2026
